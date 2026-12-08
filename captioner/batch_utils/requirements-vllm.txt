@@ -1,0 +1,8 @@
+# Dedicated vLLM batch annotation environment (aligns with rewarder/batch_utils/requirements.txt)
+vllm==0.33.0
+av>=15.0.0
+numpy<3
+Pillow>=11
+huggingface_hub>=1.0
+safetensors>=0.8.0
+# Optional: install `nvtx` for Nsight Systems NVTX timeline annotations
